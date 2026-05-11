@@ -1,0 +1,11 @@
+location     =  " East US"
+resource_group_name = "cybersky-devOps"
+
+vnet_name    =  "vnet-cybersky-dev"
+vnet_address_space = [ "10.0.0.0/16" ]
+
+subnet_name  = "cybersky-subnet-aks"
+subnet_prefixes =  [ "10.0.0.0/24" ]
+
+vm_size = "Standard DC2as v5"
+aks_name = "cs-dev-cluster"
